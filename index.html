@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TETRIS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-wrap">
+
+        <div class="side-box">
+            <h2>HOLD (C)</h2>
+            <canvas id="holdCanvas" width="120" height="120"></canvas>
+        </div>
+
+        <div class="main-box">
+            <h1>TETRIS</h1>
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+
+            <button id="startBtn">START</button>
+
+            <p class="guide">
+                ← → : 이동 | ↓ : 빠른 낙하<br>
+                ↑ : 회전 | SPACE : 즉시 낙하 | C : 홀드
+            </p>
+        </div>
+
+        <div class="right-box">
+            <div class="next-box">
+                <h2>NEXT</h2>
+                <canvas id="nextCanvas" width="120" height="330"></canvas>
+            </div>
+
+            <div class="score-box">
+                <p>점수: <span id="score">0</span></p>
+                <p>레벨: <span id="level">1</span></p>
+                <p>라인: <span id="lines">0</span></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
